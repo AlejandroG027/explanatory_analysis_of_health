@@ -12,17 +12,17 @@ raw-code: The raw .ipynb file
 
 In this study, we will be exploring 2 similar data sets, containing over a combined 500,000 adults in the United States, the District of Columbia, and 3 territories. Our data regards the health of American Adults, which was collected by the CDC in the years 2020 and 2022. We follow the typical process of exploratory analysis with:
 
-1. Data Exploration and Cleaning with Pandas, Numpy, Matplotlib, & Seaborn to identify any prelimiary patterns and associations within the data
+Data Exploration and Cleaning with Pandas, NumPy, Matplotlib, & Seaborn to identify any preliminary patterns and associations within the data, and we attempt to answer the following research questions:
 
-We attempt to answer the following research questions: 
+1. How does each State differ in general health? Can some states be observed as Generally Healthier than others? (plotly)
 
-How does each State differ in general health, can some states be observed as Generally Healthier than others?
+2. Using the data we have, could we possibly predict if an adult has had a heart attack? How well can we do so? (ScikitLearn)
 
-Using the data we have, could we possibly predict if an adult has had a heart attack? How well can we do so?
+3. How are some characteristics associated with the number of poor mental health days (in the past 30 days)? Has this changed from 2020-2022? (ScikitLearn)
 
-How are some characteristics associated with the number of poor mental health days (in the past 30 days). Has this changed from 2020-2022?
+Each research question is accompanied by a comment on findings and motivations for the chosen statistical method, as well as documentation on the full coding process.
 
-This report uses Pandas, Numpy, Matplotlib, Seaborn, ScikitLearn, & Plotly.
+I also elaborate on the many ethical concerns about this study regarding generalizability, data manipulation methods, sampling biases, and interpreting model-specific predictor coefficients.
 
 
 
